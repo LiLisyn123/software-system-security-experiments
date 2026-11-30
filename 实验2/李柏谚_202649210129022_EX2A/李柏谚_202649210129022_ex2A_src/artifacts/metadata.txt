@@ -1,0 +1,8 @@
+libc32: /mnt/d/study/软件与系统安全/software-system-security-experiments/实验2/李柏谚_202649210129022_EX2A/李柏谚_202649210129022_ex2A_src/lib32/libc.so.6
+system32=0x4f8d0
+write32=0x113a30
+binsh32=0x1bcde8
+libc64: /mnt/d/study/软件与系统安全/software-system-security-experiments/实验2/李柏谚_202649210129022_EX2A/李柏谚_202649210129022_ex2A_src/lib64/libc.so.6
+system64=0x58750
+write64=0x11c7f0
+binsh64=0x1cc42f
