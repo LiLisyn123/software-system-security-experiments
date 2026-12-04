@@ -6,3 +6,7 @@ report/*.log
 report/*.out
 report/*.toc
 report/*.synctex.gz
+bin/rop.id*
+bin/rop.nam
+bin/rop.til
+artifacts/

