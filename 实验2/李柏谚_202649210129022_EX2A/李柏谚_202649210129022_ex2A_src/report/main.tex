@@ -51,21 +51,6 @@
 
 \cover
 \thispagestyle{empty}
-\newpage
-
-\begin{abstract}
-本报告完成实验 2A。第一部分对课堂前四个实验 ret2text、ret2syscall、ret2libc1、ret2libc2 做精简
-复现，重点记录保护检查、IDA 反汇编、栈偏移、gadget 地址、payload 和成功 shell；第二部分对
-CTF-wiki 中级 ROP 中的 ret2csu 做完整分析，说明 64 位 csu gadget 的寄存器搬运、三阶段 payload、
-libc 泄露和 execve 调用，篇幅超过 4 页。
-
-前四个实验在 Kali Linux 虚拟机中完成，使用 GEF、IDA Pro、pwntools、checksec、ROPgadget 等工具；ret2csu 在同一套 \code{level5} 和 exploit 上用本地 libc 复核。
-报告中的终端、IDA 和 GEF 截图均为实际实验过程截图；ret2csu 的 checksec、gadget 和成功结果
-截图取自本地 \code{level5} 二进制与 \code{exp\_ret2csu.py} 的真实运行输出。
-
-\vspace{0.5em}
-\noindent\textbf{关键词：}栈溢出；ROP；ret2text；ret2syscall；ret2libc；ret2csu；pwntools；GEF
-\end{abstract}
 
 \newpage
 \setcounter{tocdepth}{1}
